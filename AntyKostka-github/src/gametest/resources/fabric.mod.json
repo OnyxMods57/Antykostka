@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "antykostka-gametest",
+  "version": "1.0.0",
+  "name": "AntyKostka test",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-client-gametest": [
+      "pl.ykkxz.antykostka.gametest.AntyKostkaClientGameTest"
+    ]
+  }
+}

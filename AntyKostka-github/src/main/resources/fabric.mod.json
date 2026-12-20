@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "${id}",
+  "version": "${version}",
+  "name": "${name}",
+  "description": "antykostka",
+  "authors": [
+    "ykkxz"
+  ],
+  "icon": "assets/antykostka/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pl.ykkxz.antykostka.AntyKostkaClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "${minecraft}",
+    "java": ">=${java}"
+  },
+  "custom": {
+    "modmenu": {
+      "parent": "${parent}"
+    }
+  }
+}
